@@ -16,10 +16,10 @@ This project fixes the definitions first, then puts AI on top of them.
 
 | Layer | What it gives the team |
 |---|---|
-| **Approved Measures Register** | 9 approved measures (ARR, NRR, GRR, revenue churn, logo churn, expansion ARR, time to go live, account health, adoption), each with one definition, one owner, one source model and one test. 1 deliberately unapproved measure (pipeline coverage) so the AI has something to refuse. |
+| **Approved Measures Register** | 10 approved measures (ARR, NRR, GRR, revenue churn, logo churn, expansion ARR, active accounts, time to go live, account health, adoption), each with one definition, one owner, one source model and one test. 1 deliberately unapproved measure (pipeline coverage) so the AI has something to refuse. |
 | **Account Brief mart** | One row per account: ARR now vs 12 months ago, health score, adoption trend, ticket themes, renewal flag, white space modules, and a recommended play (**grow / protect / watch**). |
 | **Public market Radar** | Real government data: named residential providers from the August 2026 Star Ratings extract (homes, ratings, staffing pressure, publicly listed customer flag) and AIHW services and places by planning region, 2024 vs 2025. |
-| **AI in the pipeline** | Support tickets are tagged by theme and sentiment inside dbt. On Snowflake this calls Cortex `CLASSIFY_TEXT` and `SENTIMENT`; locally a transparent keyword fallback returns the same labels, so every test runs either way. |
+| **AI in the pipeline** | Support tickets are tagged by theme and sentiment inside dbt: transparent keyword rules by default, Snowflake `AI_CLASSIFY` on a paid account (`use_cortex: true`), and a frozen set of Claude labels compared against the rules (see below). |
 | **AI at the front door** | A Claude skill (`skill/anz-account-brief/SKILL.md`) that answers only from the marts and the register, quotes the definition and owner, asks back on ambiguous terms ("logo or revenue churn?"), and refuses unapproved measures. |
 | **AI with proof** | An evaluation harness (`eval/`): 25 golden questions scored for correct value, definition, owner, labelling, ask backs and refusals. **24 of 25 on the first scored run**; the miss and a data bug it exposed were fixed in the same day (see below). |
 

@@ -81,4 +81,6 @@ separately ("What is our NRR?" returned 96.3% with owner in Claude Desktop).
    After the fix TriCare is 16 of 17 (94.1%), max share is 100%, still 15 staffing pressure prospects.
 3. Local rebuild after both fixes: **PASS=61 WARN=0 ERROR=0**; answer key still 23 of 23.
 
-Next: re run Q05 after the register change to confirm 25 of 25.
+**Snowflake check after rebuild (11 Dec):** register shows `active_accounts` approved, owner Chief Customer Officer;
+active accounts at Nov 2026 = **52**, matching the answer key; max low staffing share = 1.000; 15 staffing pressure prospects.
+The Q05 gap is closed at the data layer. A fresh skill run of Q05 is the last step to record 25 of 25.
