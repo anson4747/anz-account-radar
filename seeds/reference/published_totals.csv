@@ -1,0 +1,5 @@
+total_id,description,published_value,source,source_url
+residential_services_2025,Residential care services at 30 June 2025,2590,AIHW GEN Providers of aged care (Table 1),https://www.gen-agedcaredata.gov.au/topics/providers-of-aged-care
+residential_providers_2025,Providers delivering residential care at 30 June 2025,707,AIHW GEN Providers of aged care (Table 1),https://www.gen-agedcaredata.gov.au/topics/providers-of-aged-care
+registered_providers_nov_2025,Registered aged care providers at 1 November 2025,2127,Aged Care Quality and Safety Commission provider registration sector snapshot,https://www.agedcarequality.gov.au/sites/default/files/media/provider-registration-sector-snapshot.pdf
+sah_providers_mar_2026,Approved Support at Home providers with a service at 31 March 2026,950,Support at Home Program Data Report Q3 2025-26,https://www.gen-agedcaredata.gov.au/resources/publications/2026/may/support-at-home-program-data-report-1-january-31-march-2026

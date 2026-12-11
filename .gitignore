@@ -1,0 +1,12 @@
+radar.duckdb
+radar.duckdb.wal
+target/
+dbt_packages/
+logs/
+.user.yml
+raw_public/*.xlsx
+.env
+
+# Snowflake private keys: never commit
+.snowflake_keys/
+*.p8

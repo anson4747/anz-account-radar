@@ -1,0 +1,25 @@
+anz_account_radar:
+  target: dev
+  outputs:
+    # Local build: runs anywhere, no account needed
+    dev:
+      type: duckdb
+      path: "radar.duckdb"
+      threads: 4
+    # Snowflake trial deploy: set these in your own terminal, never in a file
+    #   SNOWFLAKE_ACCOUNT  (from Snowsight > Account > Account identifier, use the orgname-accountname form, e.g. ABCDEFG-XY12345)
+    #   SNOWFLAKE_USER (optional, defaults to DBT_SVC)
+    #   no password: key pair in .snowflake_keys/
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      # Service user with key pair login: no password, no MFA prompt (see scripts/make_keypair.py)
+      user: "{{ env_var('SNOWFLAKE_USER', 'DBT_SVC') }}"
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH', '.snowflake_keys/rsa_key.p8') }}"
+      role: RADAR_DEVELOPER
+      warehouse: RADAR_WH
+      database: ANZ_ACCOUNT_RADAR
+      schema: PUBLIC
+      threads: 4
+      query_tag: anz_account_radar
+      client_session_keep_alive: false
