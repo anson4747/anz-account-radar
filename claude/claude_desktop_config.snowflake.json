@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "anz-radar-snowflake": {
+      "command": "python",
+      "args": [
+        "-m",
+        "uv",
+        "tool",
+        "run",
+        "snowflake-labs-mcp",
+        "--service-config-file",
+        "C:\\Users\\anson\\Downloads\\Alaya project\\anz-account-radar\\snowflake\\mcp_tools_config.yaml",
+        "--account",
+        "FXDBMUP-ZN05056",
+        "--user",
+        "CLAUDE_MCP_SVC",
+        "--role",
+        "RADAR_READER",
+        "--warehouse",
+        "RADAR_WH",
+        "--authenticator",
+        "SNOWFLAKE_JWT",
+        "--private-key-file",
+        "C:\\Users\\anson\\Downloads\\Alaya project\\anz-account-radar\\.snowflake_keys\\rsa_key.p8"
+      ]
+    }
+  }
+}

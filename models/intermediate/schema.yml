@@ -1,0 +1,25 @@
+version: 2
+models:
+  - name: int_ticket_tags
+    columns:
+      - name: ticket_id
+        tests: [unique, not_null]
+      - name: theme
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['billing', 'rostering', 'ndis', 'clinical', 'how_to']
+      - name: ai_theme
+        description: Claude label for the ticket theme (frozen seed, see synthetic_ticket_ai_labels)
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['billing', 'rostering', 'ndis', 'clinical', 'how_to']
+      - name: ai_sentiment
+        description: Claude label for tone and churn risk
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['positive', 'neutral', 'negative', 'at_risk']

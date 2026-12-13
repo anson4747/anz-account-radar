@@ -1,0 +1,447 @@
+ticket_id,account_id,created_date,ticket_text,status
+TK00001,ACC001,2026-11-11,How do I set up a new service type for restorative care,closed
+TK00002,ACC001,2026-09-30,"Billing export failed again before month end, finance team blocked",closed
+TK00003,ACC001,2026-01-06,Request for training on the family portal for new coordinators,closed
+TK00004,ACC001,2026-02-24,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00005,ACC001,2025-12-06,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00006,ACC002,2024-07-30,Can you show us how to build a report of hours by funding stream,closed
+TK00007,ACC002,2026-11-21,Progress notes not syncing from the mobile app Not urgent.,open
+TK00008,ACC002,2025-04-06,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00009,ACC002,2026-11-18,Invoice totals do not match the funding statement for this period Not urgent.,open
+TK00010,ACC002,2026-11-09,How do I set up a new service type for restorative care,closed
+TK00011,ACC002,2026-06-10,"Support at Home claim rejected by Services Australia, need help with the invoice batch Not urgent.",closed
+TK00012,ACC002,2024-05-04,"Support at Home claim rejected by Services Australia, need help with the invoice batch",closed
+TK00013,ACC003,2025-11-04,"Billing export failed again before month end, finance team blocked",closed
+TK00014,ACC003,2025-09-02,Invoice totals do not match the funding statement for this period Not urgent.,closed
+TK00015,ACC003,2025-12-16,How do I set up a new service type for restorative care Very frustrating.,closed
+TK00016,ACC003,2025-03-01,Rostering screen very slow when filling vacant visits this morning We are considering other options if this keeps happening.,closed
+TK00017,ACC003,2025-09-25,Carers not receiving shift updates on the mobile app Our CEO is asking questions.,closed
+TK00018,ACC003,2025-02-20,Invoice totals do not match the funding statement for this period We are considering other options if this keeps happening.,closed
+TK00019,ACC003,2025-03-02,"Support at Home claim rejected by Services Australia, need help with the invoice batch Our CEO is asking questions.",closed
+TK00020,ACC003,2025-12-02,Participant contribution calculated incorrectly on statements Not urgent.,closed
+TK00021,ACC003,2025-06-27,"Support at Home claim rejected by Services Australia, need help with the invoice batch We are considering other options if this keeps happening.",closed
+TK00022,ACC003,2025-07-15,Progress notes not syncing from the mobile app Our CEO is asking questions.,closed
+TK00023,ACC003,2025-03-26,Invoice totals do not match the funding statement for this period We are considering other options if this keeps happening.,closed
+TK00024,ACC004,2026-10-01,"Support at Home claim rejected by Services Australia, need help with the invoice batch",closed
+TK00025,ACC004,2026-10-14,"Support at Home claim rejected by Services Australia, need help with the invoice batch Very frustrating.",closed
+TK00026,ACC004,2026-09-09,Invoice totals do not match the funding statement for this period We are considering other options if this keeps happening.,closed
+TK00027,ACC004,2026-08-19,Carers not receiving shift updates on the mobile app Not urgent.,closed
+TK00028,ACC004,2026-08-31,Rostering screen very slow when filling vacant visits this morning This is the third time this month.,closed
+TK00029,ACC004,2026-10-22,"Visit times changed after publishing the roster, carers confused",closed
+TK00030,ACC004,2026-11-12,Request for training on the family portal for new coordinators This is the third time this month.,closed
+TK00031,ACC004,2026-08-08,Invoice totals do not match the funding statement for this period Our CEO is asking questions.,closed
+TK00032,ACC004,2026-09-16,"Support at Home claim rejected by Services Australia, need help with the invoice batch This is the third time this month.",closed
+TK00033,ACC004,2026-11-28,Invoice totals do not match the funding statement for this period Not urgent.,closed
+TK00034,ACC004,2026-10-22,Request for training on the family portal for new coordinators This is the third time this month.,closed
+TK00035,ACC005,2026-09-29,Participant contribution calculated incorrectly on statements,closed
+TK00036,ACC005,2025-06-05,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00037,ACC005,2025-09-08,NDIS price guide update not reflected in service bookings Thanks for the quick help last time.,closed
+TK00038,ACC005,2026-10-22,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00039,ACC005,2025-10-29,How do I set up a new service type for restorative care Not urgent.,closed
+TK00040,ACC005,2025-01-08,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00041,ACC005,2025-01-04,Care plan template missing the new assessment fields Not urgent.,closed
+TK00042,ACC006,2026-11-26,How do I set up a new service type for restorative care,closed
+TK00043,ACC006,2026-11-11,Participant contribution calculated incorrectly on statements We are considering other options if this keeps happening.,closed
+TK00044,ACC006,2026-09-16,"Support at Home claim rejected by Services Australia, need help with the invoice batch",closed
+TK00045,ACC006,2026-10-12,Progress notes not syncing from the mobile app Our CEO is asking questions.,closed
+TK00046,ACC006,2026-08-16,"Support at Home claim rejected by Services Australia, need help with the invoice batch Very frustrating.",closed
+TK00047,ACC006,2026-11-07,How do I set up a new service type for restorative care Very frustrating.,closed
+TK00048,ACC006,2026-08-14,Progress notes not syncing from the mobile app,closed
+TK00049,ACC006,2026-08-07,Participant contribution calculated incorrectly on statements Very frustrating.,closed
+TK00050,ACC006,2026-09-28,"Visit times changed after publishing the roster, carers confused",closed
+TK00051,ACC006,2026-08-26,Care plan template missing the new assessment fields This is the third time this month.,closed
+TK00052,ACC006,2026-10-10,"Visit times changed after publishing the roster, carers confused",closed
+TK00053,ACC007,2024-12-23,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00054,ACC007,2025-05-31,Progress notes not syncing from the mobile app,closed
+TK00055,ACC007,2025-11-06,Rostering screen very slow when filling vacant visits this morning Thanks for the quick help last time.,closed
+TK00056,ACC007,2026-05-25,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00057,ACC007,2026-04-14,Request for training on the family portal for new coordinators,closed
+TK00058,ACC007,2025-12-07,Plan manager invoices missing NDIS line items Thanks for the quick help last time.,closed
+TK00059,ACC007,2025-07-12,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00060,ACC008,2024-01-21,"Visit times changed after publishing the roster, carers confused Thanks for the quick help last time.",closed
+TK00061,ACC008,2024-10-25,Rostering screen very slow when filling vacant visits this morning,closed
+TK00062,ACC008,2024-10-20,"Billing export failed again before month end, finance team blocked We are considering other options if this keeps happening.",closed
+TK00063,ACC008,2024-05-25,"Billing export failed again before month end, finance team blocked Very frustrating.",closed
+TK00064,ACC008,2024-06-02,"Visit times changed after publishing the roster, carers confused Very frustrating.",closed
+TK00065,ACC008,2024-04-16,Request for training on the family portal for new coordinators We are considering other options if this keeps happening.,closed
+TK00066,ACC008,2024-07-31,"Visit times changed after publishing the roster, carers confused We are considering other options if this keeps happening.",closed
+TK00067,ACC008,2024-01-10,Rostering screen very slow when filling vacant visits this morning Very frustrating.,closed
+TK00068,ACC008,2024-10-28,Rostering screen very slow when filling vacant visits this morning We are considering other options if this keeps happening.,closed
+TK00069,ACC008,2024-02-15,Invoice totals do not match the funding statement for this period Thanks for the quick help last time.,closed
+TK00070,ACC008,2024-10-18,"Visit times changed after publishing the roster, carers confused We are considering other options if this keeps happening.",closed
+TK00071,ACC009,2025-09-17,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00072,ACC009,2025-07-18,NDIS price guide update not reflected in service bookings Not urgent.,closed
+TK00073,ACC009,2026-10-21,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00074,ACC010,2024-05-21,Rostering screen very slow when filling vacant visits this morning Not urgent.,closed
+TK00075,ACC010,2026-05-18,Request for training on the family portal for new coordinators,closed
+TK00076,ACC010,2025-07-18,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00077,ACC011,2026-08-30,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00078,ACC011,2026-11-07,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00079,ACC011,2026-09-04,Can you show us how to build a report of hours by funding stream,closed
+TK00080,ACC011,2024-08-13,Can you show us how to build a report of hours by funding stream,closed
+TK00081,ACC011,2026-03-07,Request for training on the family portal for new coordinators,closed
+TK00082,ACC011,2024-02-04,Can you show us how to build a report of hours by funding stream,closed
+TK00083,ACC011,2024-05-03,Progress notes not syncing from the mobile app Thanks for the quick help last time.,closed
+TK00084,ACC012,2026-07-09,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00085,ACC012,2026-07-28,Request for training on the family portal for new coordinators,closed
+TK00086,ACC013,2024-08-19,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00087,ACC013,2024-04-04,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00088,ACC013,2026-03-26,How do I set up a new service type for restorative care,closed
+TK00089,ACC013,2024-06-14,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00090,ACC013,2025-03-24,How do I set up a new service type for restorative care Not urgent.,closed
+TK00091,ACC013,2024-05-23,NDIS price guide update not reflected in service bookings,closed
+TK00092,ACC014,2024-09-05,How do I set up a new service type for restorative care Not urgent.,closed
+TK00093,ACC014,2025-06-09,"Support at Home claim rejected by Services Australia, need help with the invoice batch",closed
+TK00094,ACC014,2026-03-08,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00095,ACC014,2026-08-16,"Billing export failed again before month end, finance team blocked Thanks for the quick help last time.",closed
+TK00096,ACC014,2026-07-28,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00097,ACC015,2025-04-24,How do I set up a new service type for restorative care,closed
+TK00098,ACC015,2025-12-15,Participant contribution calculated incorrectly on statements Not urgent.,closed
+TK00099,ACC016,2024-08-22,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00100,ACC016,2025-09-03,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00101,ACC017,2026-03-19,Care plan template missing the new assessment fields Thanks for the quick help last time.,closed
+TK00102,ACC017,2026-03-06,Participant contribution calculated incorrectly on statements Thanks for the quick help last time.,closed
+TK00103,ACC017,2024-05-10,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00104,ACC017,2024-06-30,NDIS price guide update not reflected in service bookings Not urgent.,closed
+TK00105,ACC017,2025-11-07,Progress notes not syncing from the mobile app,closed
+TK00106,ACC018,2025-05-06,Carers not receiving shift updates on the mobile app,closed
+TK00107,ACC018,2025-10-01,"Billing export failed again before month end, finance team blocked Not urgent.",closed
+TK00108,ACC018,2025-03-17,Participant contribution calculated incorrectly on statements,closed
+TK00109,ACC019,2026-09-14,Request for training on the family portal for new coordinators,closed
+TK00110,ACC019,2026-10-17,Care plan template missing the new assessment fields,closed
+TK00111,ACC019,2026-05-06,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00112,ACC019,2026-03-12,Care plan template missing the new assessment fields Not urgent.,closed
+TK00113,ACC019,2025-12-16,NDIS price guide update not reflected in service bookings Not urgent.,closed
+TK00114,ACC020,2024-06-24,Request for training on the family portal for new coordinators We are considering other options if this keeps happening.,closed
+TK00115,ACC020,2024-08-31,"Visit times changed after publishing the roster, carers confused Our CEO is asking questions.",closed
+TK00116,ACC020,2024-01-05,How do I set up a new service type for restorative care We are considering other options if this keeps happening.,closed
+TK00117,ACC020,2024-10-30,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00118,ACC020,2024-01-16,How do I set up a new service type for restorative care We are considering other options if this keeps happening.,closed
+TK00119,ACC020,2024-02-16,"Billing export failed again before month end, finance team blocked Our CEO is asking questions.",closed
+TK00120,ACC020,2024-03-27,"Billing export failed again before month end, finance team blocked Our CEO is asking questions.",closed
+TK00121,ACC020,2024-09-20,"Support at Home claim rejected by Services Australia, need help with the invoice batch We are considering other options if this keeps happening.",closed
+TK00122,ACC020,2024-09-05,"Support at Home claim rejected by Services Australia, need help with the invoice batch Our CEO is asking questions.",closed
+TK00123,ACC020,2024-09-07,Progress notes not syncing from the mobile app Not urgent.,closed
+TK00124,ACC020,2024-10-06,Rostering screen very slow when filling vacant visits this morning,closed
+TK00125,ACC020,2024-06-23,Carers not receiving shift updates on the mobile app Very frustrating.,closed
+TK00126,ACC020,2024-01-21,Carers not receiving shift updates on the mobile app This is the third time this month.,closed
+TK00127,ACC020,2024-09-16,"Billing export failed again before month end, finance team blocked Thanks for the quick help last time.",closed
+TK00128,ACC021,2025-07-20,"Billing export failed again before month end, finance team blocked Thanks for the quick help last time.",closed
+TK00129,ACC021,2024-09-20,Progress notes not syncing from the mobile app Not urgent.,closed
+TK00130,ACC021,2025-02-20,"Visit times changed after publishing the roster, carers confused Our CEO is asking questions.",closed
+TK00131,ACC021,2025-08-25,Plan manager invoices missing NDIS line items,closed
+TK00132,ACC021,2025-06-07,Carers not receiving shift updates on the mobile app This is the third time this month.,closed
+TK00133,ACC021,2024-09-30,Rostering screen very slow when filling vacant visits this morning Thanks for the quick help last time.,closed
+TK00134,ACC021,2025-08-19,"Visit times changed after publishing the roster, carers confused",closed
+TK00135,ACC021,2025-01-27,Progress notes not syncing from the mobile app Our CEO is asking questions.,closed
+TK00136,ACC021,2025-09-30,"Billing export failed again before month end, finance team blocked Not urgent.",closed
+TK00137,ACC021,2025-05-15,Rostering screen very slow when filling vacant visits this morning Our CEO is asking questions.,closed
+TK00138,ACC022,2025-06-20,Rostering screen very slow when filling vacant visits this morning Very frustrating.,closed
+TK00139,ACC022,2025-07-19,Participant contribution calculated incorrectly on statements Very frustrating.,closed
+TK00140,ACC022,2025-08-11,"Support at Home claim rejected by Services Australia, need help with the invoice batch Very frustrating.",closed
+TK00141,ACC022,2025-07-30,Carers not receiving shift updates on the mobile app We are considering other options if this keeps happening.,closed
+TK00142,ACC022,2025-10-24,Participant contribution calculated incorrectly on statements This is the third time this month.,closed
+TK00143,ACC022,2025-10-30,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00144,ACC022,2025-11-06,Rostering screen very slow when filling vacant visits this morning This is the third time this month.,closed
+TK00145,ACC022,2025-10-14,How do I set up a new service type for restorative care,closed
+TK00146,ACC022,2025-06-16,"Billing export failed again before month end, finance team blocked Very frustrating.",closed
+TK00147,ACC022,2025-06-24,Can you show us how to build a report of hours by funding stream We are considering other options if this keeps happening.,closed
+TK00148,ACC022,2025-10-21,Care plan template missing the new assessment fields,closed
+TK00149,ACC022,2025-11-29,"Support at Home claim rejected by Services Australia, need help with the invoice batch",closed
+TK00150,ACC022,2025-09-17,"Billing export failed again before month end, finance team blocked Thanks for the quick help last time.",closed
+TK00151,ACC023,2026-09-03,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00152,ACC023,2026-04-12,Rostering screen very slow when filling vacant visits this morning,closed
+TK00153,ACC023,2026-08-16,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00154,ACC023,2026-10-30,Request for training on the family portal for new coordinators,closed
+TK00155,ACC023,2025-10-02,Plan manager invoices missing NDIS line items,closed
+TK00156,ACC024,2024-05-17,"Support at Home claim rejected by Services Australia, need help with the invoice batch",closed
+TK00157,ACC024,2024-06-28,NDIS price guide update not reflected in service bookings Not urgent.,closed
+TK00158,ACC024,2025-07-29,"Visit times changed after publishing the roster, carers confused Very frustrating.",closed
+TK00159,ACC024,2024-08-13,"Billing export failed again before month end, finance team blocked",closed
+TK00160,ACC024,2025-01-16,"Support at Home claim rejected by Services Australia, need help with the invoice batch Very frustrating.",closed
+TK00161,ACC024,2024-06-01,"Support at Home claim rejected by Services Australia, need help with the invoice batch Very frustrating.",closed
+TK00162,ACC024,2025-07-10,Invoice totals do not match the funding statement for this period Not urgent.,closed
+TK00163,ACC024,2024-12-24,Participant contribution calculated incorrectly on statements Not urgent.,closed
+TK00164,ACC024,2024-01-12,"Visit times changed after publishing the roster, carers confused This is the third time this month.",closed
+TK00165,ACC024,2024-01-17,Invoice totals do not match the funding statement for this period We are considering other options if this keeps happening.,closed
+TK00166,ACC024,2024-09-08,Participant contribution calculated incorrectly on statements Not urgent.,closed
+TK00167,ACC024,2024-12-31,"Billing export failed again before month end, finance team blocked Very frustrating.",closed
+TK00168,ACC024,2024-03-09,"Billing export failed again before month end, finance team blocked We are considering other options if this keeps happening.",closed
+TK00169,ACC025,2024-01-07,"Visit times changed after publishing the roster, carers confused Not urgent.",closed
+TK00170,ACC025,2024-05-14,Request for training on the family portal for new coordinators,closed
+TK00171,ACC025,2026-04-16,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00172,ACC025,2026-01-16,Rostering screen very slow when filling vacant visits this morning,closed
+TK00173,ACC026,2026-11-16,Carers not receiving shift updates on the mobile app Not urgent.,closed
+TK00174,ACC026,2026-10-02,Rostering screen very slow when filling vacant visits this morning Thanks for the quick help last time.,closed
+TK00175,ACC026,2026-10-30,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00176,ACC026,2026-10-08,How do I set up a new service type for restorative care Our CEO is asking questions.,closed
+TK00177,ACC026,2026-08-24,Progress notes not syncing from the mobile app Thanks for the quick help last time.,closed
+TK00178,ACC026,2026-11-18,Invoice totals do not match the funding statement for this period,open
+TK00179,ACC026,2026-11-22,Invoice totals do not match the funding statement for this period Thanks for the quick help last time.,closed
+TK00180,ACC026,2026-10-17,Invoice totals do not match the funding statement for this period Thanks for the quick help last time.,closed
+TK00181,ACC027,2025-08-14,Participant contribution calculated incorrectly on statements,closed
+TK00182,ACC027,2026-03-03,Request for training on the family portal for new coordinators,closed
+TK00183,ACC027,2024-05-05,How do I set up a new service type for restorative care Not urgent.,closed
+TK00184,ACC027,2024-11-25,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00185,ACC027,2025-01-19,Progress notes not syncing from the mobile app,closed
+TK00186,ACC027,2026-03-16,"Billing export failed again before month end, finance team blocked Thanks for the quick help last time.",closed
+TK00187,ACC027,2026-06-16,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00188,ACC028,2025-07-23,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00189,ACC028,2025-04-02,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00190,ACC028,2025-12-03,"Billing export failed again before month end, finance team blocked",closed
+TK00191,ACC028,2025-02-15,Invoice totals do not match the funding statement for this period Not urgent.,closed
+TK00192,ACC028,2026-05-22,Participant contribution calculated incorrectly on statements Thanks for the quick help last time.,closed
+TK00193,ACC028,2025-05-22,Can you show us how to build a report of hours by funding stream,closed
+TK00194,ACC028,2026-05-16,"Visit times changed after publishing the roster, carers confused Not urgent.",closed
+TK00195,ACC028,2025-06-19,NDIS price guide update not reflected in service bookings Thanks for the quick help last time.,closed
+TK00196,ACC029,2026-07-07,NDIS price guide update not reflected in service bookings Thanks for the quick help last time.,closed
+TK00197,ACC029,2024-10-18,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00198,ACC029,2024-01-13,How do I set up a new service type for restorative care Not urgent.,closed
+TK00199,ACC029,2024-02-27,Can you show us how to build a report of hours by funding stream,closed
+TK00200,ACC029,2024-09-27,How do I set up a new service type for restorative care Not urgent.,closed
+TK00201,ACC030,2026-08-08,Invoice totals do not match the funding statement for this period Not urgent.,closed
+TK00202,ACC030,2026-09-24,Carers not receiving shift updates on the mobile app Very frustrating.,closed
+TK00203,ACC030,2026-10-13,"Visit times changed after publishing the roster, carers confused Our CEO is asking questions.",closed
+TK00204,ACC030,2026-08-22,Can you show us how to build a report of hours by funding stream Very frustrating.,closed
+TK00205,ACC030,2026-09-03,Care plan template missing the new assessment fields Thanks for the quick help last time.,closed
+TK00206,ACC030,2026-08-18,Can you show us how to build a report of hours by funding stream This is the third time this month.,closed
+TK00207,ACC030,2026-08-02,"Support at Home claim rejected by Services Australia, need help with the invoice batch Not urgent.",closed
+TK00208,ACC030,2026-09-01,Participant contribution calculated incorrectly on statements Our CEO is asking questions.,closed
+TK00209,ACC030,2026-10-12,"Support at Home claim rejected by Services Australia, need help with the invoice batch Very frustrating.",closed
+TK00210,ACC030,2026-10-01,Carers not receiving shift updates on the mobile app Not urgent.,closed
+TK00211,ACC030,2026-10-19,Participant contribution calculated incorrectly on statements Our CEO is asking questions.,closed
+TK00212,ACC030,2026-11-15,Request for training on the family portal for new coordinators,closed
+TK00213,ACC030,2026-09-26,"Visit times changed after publishing the roster, carers confused",closed
+TK00214,ACC030,2026-09-19,Participant contribution calculated incorrectly on statements We are considering other options if this keeps happening.,closed
+TK00215,ACC030,2026-11-19,Progress notes not syncing from the mobile app Thanks for the quick help last time.,open
+TK00216,ACC031,2026-04-17,Participant contribution calculated incorrectly on statements Not urgent.,closed
+TK00217,ACC031,2026-08-02,Care plan template missing the new assessment fields Not urgent.,closed
+TK00218,ACC031,2026-07-30,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00219,ACC031,2025-12-19,NDIS price guide update not reflected in service bookings,closed
+TK00220,ACC031,2026-09-24,"Billing export failed again before month end, finance team blocked",closed
+TK00221,ACC031,2026-06-20,"Visit times changed after publishing the roster, carers confused",closed
+TK00222,ACC031,2025-04-23,"Visit times changed after publishing the roster, carers confused",closed
+TK00223,ACC032,2024-02-25,Carers not receiving shift updates on the mobile app Thanks for the quick help last time.,closed
+TK00224,ACC032,2026-08-03,NDIS price guide update not reflected in service bookings Not urgent.,closed
+TK00225,ACC032,2024-01-16,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00226,ACC032,2026-05-30,Rostering screen very slow when filling vacant visits this morning Not urgent.,closed
+TK00227,ACC032,2024-07-28,"Support at Home claim rejected by Services Australia, need help with the invoice batch Thanks for the quick help last time.",closed
+TK00228,ACC032,2025-06-02,How do I set up a new service type for restorative care,closed
+TK00229,ACC033,2026-10-07,Carers not receiving shift updates on the mobile app Not urgent.,closed
+TK00230,ACC033,2026-10-22,Progress notes not syncing from the mobile app This is the third time this month.,closed
+TK00231,ACC033,2026-09-10,Participant contribution calculated incorrectly on statements We are considering other options if this keeps happening.,closed
+TK00232,ACC033,2026-09-29,"Support at Home claim rejected by Services Australia, need help with the invoice batch Thanks for the quick help last time.",closed
+TK00233,ACC033,2026-11-14,Rostering screen very slow when filling vacant visits this morning Very frustrating.,closed
+TK00234,ACC033,2026-10-15,"Support at Home claim rejected by Services Australia, need help with the invoice batch Thanks for the quick help last time.",closed
+TK00235,ACC033,2026-10-08,"Billing export failed again before month end, finance team blocked Thanks for the quick help last time.",closed
+TK00236,ACC033,2026-08-05,Rostering screen very slow when filling vacant visits this morning Our CEO is asking questions.,closed
+TK00237,ACC033,2026-10-12,Rostering screen very slow when filling vacant visits this morning Our CEO is asking questions.,closed
+TK00238,ACC033,2026-08-19,"Billing export failed again before month end, finance team blocked Very frustrating.",closed
+TK00239,ACC033,2026-11-20,"Visit times changed after publishing the roster, carers confused This is the third time this month.",open
+TK00240,ACC033,2026-09-03,Progress notes not syncing from the mobile app We are considering other options if this keeps happening.,closed
+TK00241,ACC033,2026-09-19,Invoice totals do not match the funding statement for this period Our CEO is asking questions.,closed
+TK00242,ACC033,2026-11-02,"Support at Home claim rejected by Services Australia, need help with the invoice batch Thanks for the quick help last time.",closed
+TK00243,ACC034,2026-04-18,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00244,ACC034,2025-09-25,Plan manager invoices missing NDIS line items Thanks for the quick help last time.,closed
+TK00245,ACC034,2024-04-16,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00246,ACC034,2024-10-01,Rostering screen very slow when filling vacant visits this morning Thanks for the quick help last time.,closed
+TK00247,ACC034,2025-03-19,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00248,ACC034,2026-09-14,Progress notes not syncing from the mobile app,closed
+TK00249,ACC034,2024-02-09,Plan manager invoices missing NDIS line items,closed
+TK00250,ACC035,2025-03-01,"Billing export failed again before month end, finance team blocked Not urgent.",closed
+TK00251,ACC035,2025-11-14,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00252,ACC035,2024-06-05,Progress notes not syncing from the mobile app Thanks for the quick help last time.,closed
+TK00253,ACC035,2026-02-27,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00254,ACC036,2026-11-29,Participant contribution calculated incorrectly on statements Our CEO is asking questions.,closed
+TK00255,ACC036,2026-08-17,"Visit times changed after publishing the roster, carers confused Our CEO is asking questions.",closed
+TK00256,ACC036,2026-08-22,Plan manager invoices missing NDIS line items This is the third time this month.,closed
+TK00257,ACC036,2026-10-25,Participant contribution calculated incorrectly on statements Our CEO is asking questions.,closed
+TK00258,ACC036,2026-11-22,"Billing export failed again before month end, finance team blocked",open
+TK00259,ACC036,2026-08-19,"Visit times changed after publishing the roster, carers confused This is the third time this month.",closed
+TK00260,ACC036,2026-09-16,How do I set up a new service type for restorative care Our CEO is asking questions.,closed
+TK00261,ACC036,2026-09-23,"Support at Home claim rejected by Services Australia, need help with the invoice batch Not urgent.",closed
+TK00262,ACC036,2026-08-17,Rostering screen very slow when filling vacant visits this morning Thanks for the quick help last time.,closed
+TK00263,ACC036,2026-08-11,Progress notes not syncing from the mobile app We are considering other options if this keeps happening.,closed
+TK00264,ACC036,2026-11-25,"Billing export failed again before month end, finance team blocked Our CEO is asking questions.",closed
+TK00265,ACC037,2026-01-06,Request for training on the family portal for new coordinators,closed
+TK00266,ACC037,2026-10-22,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00267,ACC037,2025-05-30,Request for training on the family portal for new coordinators,closed
+TK00268,ACC037,2026-09-07,Plan manager invoices missing NDIS line items Thanks for the quick help last time.,closed
+TK00269,ACC037,2025-07-17,How do I set up a new service type for restorative care,closed
+TK00270,ACC037,2025-09-12,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00271,ACC038,2026-11-20,Invoice totals do not match the funding statement for this period We are considering other options if this keeps happening.,closed
+TK00272,ACC038,2026-10-28,Participant contribution calculated incorrectly on statements Very frustrating.,closed
+TK00273,ACC038,2026-09-27,"Billing export failed again before month end, finance team blocked Not urgent.",closed
+TK00274,ACC038,2026-08-24,Rostering screen very slow when filling vacant visits this morning We are considering other options if this keeps happening.,closed
+TK00275,ACC038,2026-11-12,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00276,ACC038,2026-08-30,Care plan template missing the new assessment fields,closed
+TK00277,ACC038,2026-08-19,Can you show us how to build a report of hours by funding stream,closed
+TK00278,ACC038,2026-09-03,Rostering screen very slow when filling vacant visits this morning This is the third time this month.,closed
+TK00279,ACC038,2026-09-06,"Visit times changed after publishing the roster, carers confused Our CEO is asking questions.",closed
+TK00280,ACC038,2026-11-14,Rostering screen very slow when filling vacant visits this morning Not urgent.,closed
+TK00281,ACC038,2026-08-24,Invoice totals do not match the funding statement for this period Very frustrating.,closed
+TK00282,ACC038,2026-10-23,Request for training on the family portal for new coordinators We are considering other options if this keeps happening.,closed
+TK00283,ACC039,2026-04-29,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00284,ACC039,2024-06-18,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00285,ACC039,2025-07-07,Rostering screen very slow when filling vacant visits this morning Thanks for the quick help last time.,closed
+TK00286,ACC039,2024-10-17,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00287,ACC039,2025-09-02,NDIS price guide update not reflected in service bookings Thanks for the quick help last time.,closed
+TK00288,ACC039,2025-04-20,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00289,ACC039,2024-09-26,Plan manager invoices missing NDIS line items Not urgent.,closed
+TK00290,ACC040,2026-11-03,"Support at Home claim rejected by Services Australia, need help with the invoice batch Not urgent.",closed
+TK00291,ACC040,2026-10-23,Invoice totals do not match the funding statement for this period Not urgent.,closed
+TK00292,ACC040,2026-09-19,Care plan template missing the new assessment fields Thanks for the quick help last time.,closed
+TK00293,ACC040,2026-11-15,Progress notes not syncing from the mobile app Thanks for the quick help last time.,closed
+TK00294,ACC040,2026-09-15,"Support at Home claim rejected by Services Australia, need help with the invoice batch Thanks for the quick help last time.",closed
+TK00295,ACC040,2026-11-28,"Support at Home claim rejected by Services Australia, need help with the invoice batch We are considering other options if this keeps happening.",open
+TK00296,ACC040,2026-10-02,"Billing export failed again before month end, finance team blocked Our CEO is asking questions.",closed
+TK00297,ACC040,2026-11-20,Rostering screen very slow when filling vacant visits this morning,open
+TK00298,ACC040,2026-08-08,Invoice totals do not match the funding statement for this period Very frustrating.,closed
+TK00299,ACC040,2026-10-28,"Support at Home claim rejected by Services Australia, need help with the invoice batch Thanks for the quick help last time.",closed
+TK00300,ACC040,2026-09-17,Progress notes not syncing from the mobile app Thanks for the quick help last time.,closed
+TK00301,ACC040,2026-08-11,Progress notes not syncing from the mobile app This is the third time this month.,closed
+TK00302,ACC040,2026-11-26,Invoice totals do not match the funding statement for this period Very frustrating.,open
+TK00303,ACC040,2026-08-28,Participant contribution calculated incorrectly on statements,closed
+TK00304,ACC040,2026-09-13,Plan manager invoices missing NDIS line items Thanks for the quick help last time.,closed
+TK00305,ACC041,2026-09-29,Participant contribution calculated incorrectly on statements Not urgent.,closed
+TK00306,ACC041,2026-10-11,How do I set up a new service type for restorative care Not urgent.,closed
+TK00307,ACC041,2026-09-29,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00308,ACC041,2026-09-04,Carers not receiving shift updates on the mobile app This is the third time this month.,closed
+TK00309,ACC041,2026-09-15,Carers not receiving shift updates on the mobile app We are considering other options if this keeps happening.,closed
+TK00310,ACC041,2026-10-24,Participant contribution calculated incorrectly on statements Not urgent.,closed
+TK00311,ACC041,2026-10-08,How do I set up a new service type for restorative care Our CEO is asking questions.,closed
+TK00312,ACC041,2026-08-21,Rostering screen very slow when filling vacant visits this morning Not urgent.,closed
+TK00313,ACC041,2026-10-12,Participant contribution calculated incorrectly on statements Very frustrating.,closed
+TK00314,ACC041,2026-09-17,Rostering screen very slow when filling vacant visits this morning We are considering other options if this keeps happening.,closed
+TK00315,ACC041,2026-10-30,"Billing export failed again before month end, finance team blocked We are considering other options if this keeps happening.",closed
+TK00316,ACC041,2026-08-27,Progress notes not syncing from the mobile app This is the third time this month.,closed
+TK00317,ACC042,2025-04-04,How do I set up a new service type for restorative care Not urgent.,closed
+TK00318,ACC042,2026-10-17,"Support at Home claim rejected by Services Australia, need help with the invoice batch",closed
+TK00319,ACC042,2025-02-21,Progress notes not syncing from the mobile app Not urgent.,closed
+TK00320,ACC042,2024-07-17,Care plan template missing the new assessment fields Not urgent.,closed
+TK00321,ACC042,2025-01-24,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00322,ACC042,2024-08-05,Rostering screen very slow when filling vacant visits this morning Not urgent.,closed
+TK00323,ACC043,2026-06-19,Request for training on the family portal for new coordinators,closed
+TK00324,ACC043,2024-04-20,Care plan template missing the new assessment fields,closed
+TK00325,ACC043,2025-09-01,How do I set up a new service type for restorative care Not urgent.,closed
+TK00326,ACC043,2024-04-01,Carers not receiving shift updates on the mobile app,closed
+TK00327,ACC043,2026-10-04,How do I set up a new service type for restorative care Not urgent.,closed
+TK00328,ACC043,2024-07-16,Request for training on the family portal for new coordinators,closed
+TK00329,ACC043,2025-05-09,How do I set up a new service type for restorative care Not urgent.,closed
+TK00330,ACC044,2025-08-04,Participant contribution calculated incorrectly on statements,closed
+TK00331,ACC044,2026-02-25,"Billing export failed again before month end, finance team blocked",closed
+TK00332,ACC044,2025-09-12,"Billing export failed again before month end, finance team blocked Thanks for the quick help last time.",closed
+TK00333,ACC044,2025-10-18,Rostering screen very slow when filling vacant visits this morning,closed
+TK00334,ACC045,2026-08-15,Invoice totals do not match the funding statement for this period We are considering other options if this keeps happening.,closed
+TK00335,ACC045,2026-09-21,"Visit times changed after publishing the roster, carers confused This is the third time this month.",closed
+TK00336,ACC045,2026-09-09,Rostering screen very slow when filling vacant visits this morning,closed
+TK00337,ACC045,2026-10-05,Progress notes not syncing from the mobile app Thanks for the quick help last time.,closed
+TK00338,ACC045,2026-08-23,Carers not receiving shift updates on the mobile app We are considering other options if this keeps happening.,closed
+TK00339,ACC045,2026-09-01,Invoice totals do not match the funding statement for this period This is the third time this month.,closed
+TK00340,ACC045,2026-10-18,Rostering screen very slow when filling vacant visits this morning Very frustrating.,closed
+TK00341,ACC045,2026-11-17,Rostering screen very slow when filling vacant visits this morning Very frustrating.,open
+TK00342,ACC045,2026-10-12,"Visit times changed after publishing the roster, carers confused We are considering other options if this keeps happening.",closed
+TK00343,ACC045,2026-09-06,Rostering screen very slow when filling vacant visits this morning We are considering other options if this keeps happening.,closed
+TK00344,ACC045,2026-08-08,Participant contribution calculated incorrectly on statements Very frustrating.,closed
+TK00345,ACC046,2025-11-27,Invoice totals do not match the funding statement for this period Thanks for the quick help last time.,closed
+TK00346,ACC046,2026-03-15,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00347,ACC046,2026-03-29,How do I set up a new service type for restorative care Not urgent.,closed
+TK00348,ACC046,2025-11-21,NDIS price guide update not reflected in service bookings Thanks for the quick help last time.,closed
+TK00349,ACC046,2026-05-14,How do I set up a new service type for restorative care,closed
+TK00350,ACC047,2026-07-23,"Visit times changed after publishing the roster, carers confused",closed
+TK00351,ACC047,2024-01-17,Invoice totals do not match the funding statement for this period Not urgent.,closed
+TK00352,ACC047,2026-03-15,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00353,ACC047,2026-01-20,NDIS price guide update not reflected in service bookings,closed
+TK00354,ACC047,2024-03-30,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00355,ACC047,2025-02-09,Carers not receiving shift updates on the mobile app Thanks for the quick help last time.,closed
+TK00356,ACC048,2025-03-05,Request for training on the family portal for new coordinators,closed
+TK00357,ACC048,2025-03-19,Rostering screen very slow when filling vacant visits this morning Thanks for the quick help last time.,closed
+TK00358,ACC048,2024-07-30,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00359,ACC048,2026-09-01,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00360,ACC048,2024-08-24,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00361,ACC049,2026-04-27,Invoice totals do not match the funding statement for this period,closed
+TK00362,ACC049,2025-12-23,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00363,ACC049,2024-11-01,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00364,ACC049,2024-08-05,How do I set up a new service type for restorative care,closed
+TK00365,ACC049,2026-04-22,Care plan template missing the new assessment fields Thanks for the quick help last time.,closed
+TK00366,ACC049,2024-11-22,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00367,ACC050,2025-10-15,Request for training on the family portal for new coordinators Not urgent.,closed
+TK00368,ACC050,2025-01-15,How do I set up a new service type for restorative care Not urgent.,closed
+TK00369,ACC050,2025-04-29,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00370,ACC050,2026-05-18,Participant contribution calculated incorrectly on statements,closed
+TK00371,ACC050,2025-09-19,How do I set up a new service type for restorative care Not urgent.,closed
+TK00372,ACC051,2025-12-12,How do I set up a new service type for restorative care Not urgent.,closed
+TK00373,ACC051,2025-07-02,Participant contribution calculated incorrectly on statements,closed
+TK00374,ACC051,2024-06-23,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00375,ACC051,2026-02-11,Request for training on the family portal for new coordinators,closed
+TK00376,ACC051,2026-02-10,Can you show us how to build a report of hours by funding stream,closed
+TK00377,ACC052,2026-10-28,"Billing export failed again before month end, finance team blocked We are considering other options if this keeps happening.",closed
+TK00378,ACC052,2026-08-11,Participant contribution calculated incorrectly on statements This is the third time this month.,closed
+TK00379,ACC052,2026-09-14,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00380,ACC052,2026-10-25,"Visit times changed after publishing the roster, carers confused Thanks for the quick help last time.",closed
+TK00381,ACC052,2026-09-14,Care plan template missing the new assessment fields Thanks for the quick help last time.,closed
+TK00382,ACC052,2026-09-04,"Support at Home claim rejected by Services Australia, need help with the invoice batch Our CEO is asking questions.",closed
+TK00383,ACC052,2026-10-15,Invoice totals do not match the funding statement for this period We are considering other options if this keeps happening.,closed
+TK00384,ACC052,2026-09-22,"Billing export failed again before month end, finance team blocked",closed
+TK00385,ACC052,2026-11-03,Invoice totals do not match the funding statement for this period Our CEO is asking questions.,closed
+TK00386,ACC052,2026-08-24,How do I set up a new service type for restorative care Our CEO is asking questions.,closed
+TK00387,ACC052,2026-10-03,Request for training on the family portal for new coordinators Very frustrating.,closed
+TK00388,ACC053,2026-05-30,Can you show us how to build a report of hours by funding stream This is the third time this month.,closed
+TK00389,ACC053,2025-11-04,Care plan template missing the new assessment fields,closed
+TK00390,ACC053,2025-05-19,Request for training on the family portal for new coordinators,closed
+TK00391,ACC053,2026-05-20,Carers not receiving shift updates on the mobile app Our CEO is asking questions.,closed
+TK00392,ACC053,2026-03-21,Request for training on the family portal for new coordinators Our CEO is asking questions.,closed
+TK00393,ACC053,2026-03-24,Invoice totals do not match the funding statement for this period We are considering other options if this keeps happening.,closed
+TK00394,ACC053,2026-05-03,Carers not receiving shift updates on the mobile app We are considering other options if this keeps happening.,closed
+TK00395,ACC053,2025-11-16,Carers not receiving shift updates on the mobile app Not urgent.,closed
+TK00396,ACC053,2026-06-02,Participant contribution calculated incorrectly on statements Our CEO is asking questions.,closed
+TK00397,ACC053,2026-06-06,"Billing export failed again before month end, finance team blocked Our CEO is asking questions.",closed
+TK00398,ACC053,2025-06-12,"Billing export failed again before month end, finance team blocked Our CEO is asking questions.",closed
+TK00399,ACC053,2025-06-25,Carers not receiving shift updates on the mobile app We are considering other options if this keeps happening.,closed
+TK00400,ACC053,2026-03-09,How do I set up a new service type for restorative care We are considering other options if this keeps happening.,closed
+TK00401,ACC053,2025-03-05,Invoice totals do not match the funding statement for this period Thanks for the quick help last time.,closed
+TK00402,ACC054,2026-10-12,Care plan template missing the new assessment fields We are considering other options if this keeps happening.,closed
+TK00403,ACC054,2026-09-14,Care plan template missing the new assessment fields,closed
+TK00404,ACC054,2026-09-10,Request for training on the family portal for new coordinators,closed
+TK00405,ACC054,2026-10-31,Carers not receiving shift updates on the mobile app Our CEO is asking questions.,closed
+TK00406,ACC054,2026-11-26,Participant contribution calculated incorrectly on statements,closed
+TK00407,ACC054,2026-08-22,Request for training on the family portal for new coordinators Very frustrating.,closed
+TK00408,ACC054,2026-09-29,Can you show us how to build a report of hours by funding stream This is the third time this month.,closed
+TK00409,ACC054,2026-08-09,Carers not receiving shift updates on the mobile app This is the third time this month.,closed
+TK00410,ACC054,2026-08-15,Can you show us how to build a report of hours by funding stream This is the third time this month.,closed
+TK00411,ACC055,2026-05-24,Rostering screen very slow when filling vacant visits this morning,closed
+TK00412,ACC055,2025-12-07,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00413,ACC055,2026-07-21,How do I set up a new service type for restorative care Thanks for the quick help last time.,closed
+TK00414,ACC055,2024-09-21,Care plan template missing the new assessment fields Not urgent.,closed
+TK00415,ACC056,2025-06-13,Invoice totals do not match the funding statement for this period Thanks for the quick help last time.,closed
+TK00416,ACC056,2025-07-17,How do I set up a new service type for restorative care Not urgent.,closed
+TK00417,ACC056,2024-11-30,"Visit times changed after publishing the roster, carers confused",closed
+TK00418,ACC056,2024-11-14,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00419,ACC056,2025-11-06,How do I set up a new service type for restorative care,closed
+TK00420,ACC056,2025-04-11,How do I set up a new service type for restorative care Not urgent.,closed
+TK00421,ACC056,2026-04-02,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00422,ACC057,2025-12-05,Progress notes not syncing from the mobile app,closed
+TK00423,ACC057,2026-10-29,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00424,ACC057,2026-07-23,Can you show us how to build a report of hours by funding stream Thanks for the quick help last time.,closed
+TK00425,ACC057,2026-04-21,Rostering screen very slow when filling vacant visits this morning Not urgent.,closed
+TK00426,ACC057,2026-08-21,Can you show us how to build a report of hours by funding stream,closed
+TK00427,ACC057,2026-01-03,How do I set up a new service type for restorative care Not urgent.,closed
+TK00428,ACC058,2026-11-14,"Billing export failed again before month end, finance team blocked We are considering other options if this keeps happening.",closed
+TK00429,ACC058,2026-10-20,How do I set up a new service type for restorative care Not urgent.,closed
+TK00430,ACC058,2026-08-08,Invoice totals do not match the funding statement for this period Our CEO is asking questions.,closed
+TK00431,ACC058,2026-08-28,Care plan template missing the new assessment fields Our CEO is asking questions.,closed
+TK00432,ACC058,2026-10-05,How do I set up a new service type for restorative care,closed
+TK00433,ACC058,2026-10-17,Progress notes not syncing from the mobile app,closed
+TK00434,ACC058,2026-11-03,Rostering screen very slow when filling vacant visits this morning We are considering other options if this keeps happening.,closed
+TK00435,ACC058,2026-09-09,Request for training on the family portal for new coordinators Thanks for the quick help last time.,closed
+TK00436,ACC058,2026-11-14,Carers not receiving shift updates on the mobile app This is the third time this month.,closed
+TK00437,ACC059,2025-07-07,"Support at Home claim rejected by Services Australia, need help with the invoice batch Not urgent.",closed
+TK00438,ACC059,2025-07-14,Can you show us how to build a report of hours by funding stream Not urgent.,closed
+TK00439,ACC060,2024-11-28,Can you show us how to build a report of hours by funding stream This is the third time this month.,closed
+TK00440,ACC060,2025-12-27,Rostering screen very slow when filling vacant visits this morning Very frustrating.,closed
+TK00441,ACC060,2025-06-28,How do I set up a new service type for restorative care We are considering other options if this keeps happening.,closed
+TK00442,ACC060,2025-09-08,Rostering screen very slow when filling vacant visits this morning Our CEO is asking questions.,closed
+TK00443,ACC060,2025-10-17,Participant contribution calculated incorrectly on statements This is the third time this month.,closed
+TK00444,ACC060,2024-12-27,Invoice totals do not match the funding statement for this period Thanks for the quick help last time.,closed
+TK00445,ACC060,2024-10-30,Participant contribution calculated incorrectly on statements Very frustrating.,closed
+TK00446,ACC060,2025-12-24,How do I set up a new service type for restorative care This is the third time this month.,closed

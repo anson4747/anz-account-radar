@@ -1,0 +1,35 @@
+name: anz_account_radar
+version: "1.0.0"
+config-version: 2
+profile: anz_account_radar
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+vars:
+  as_of_month: "2026-11-01"
+  first_month: "2024-01-01"
+
+seeds:
+  anz_account_radar:
+    +schema: raw
+    synthetic:
+      +tags: ["synthetic"]
+    public:
+      +tags: ["public"]
+    reference:
+      +tags: ["reference"]
+
+models:
+  anz_account_radar:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: table
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts

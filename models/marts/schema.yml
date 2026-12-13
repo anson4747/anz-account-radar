@@ -1,0 +1,59 @@
+version: 2
+
+models:
+  - name: mart_account_brief
+    description: "One row per ANZ account (SYNTHETIC accounts only). Read by the Claude skill."
+    columns:
+      - name: account_id
+        tests: [unique, not_null]
+      - name: recommended_play
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['grow', 'protect', 'watch', 'churned', 'implementing']
+  - name: mart_revenue_metrics_monthly
+    description: "Approved revenue measures by month. Definitions live in mart_measures_register."
+    columns:
+      - name: month_start
+        tests: [unique, not_null]
+  - name: mart_account_health
+    columns:
+      - name: account_id
+        tests: [unique, not_null]
+  - name: mart_measures_register
+    columns:
+      - name: measure_id
+        tests: [unique, not_null]
+      - name: owner_role
+        tests: [not_null]
+      - name: status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['approved', 'not_approved']
+  - name: mart_provider_signals
+    description: "REAL public Star Ratings (Aug 2026) rolled up to named providers. Signals are conversation prompts only."
+    columns:
+      - name: provider_name
+        tests: [unique, not_null]
+  - name: mart_market_regions
+    description: "REAL public AIHW services and places, 2024 vs 2025, by planning region."
+
+seeds:
+  - name: synthetic_tickets
+    config:
+      column_types:
+        ticket_text: varchar
+  - name: synthetic_implementations
+    config:
+      column_types:
+        go_live_date: varchar
+  - name: mart_ai_label_agreement
+    description: Agreement between Claude ticket labels and the primary rules (synthetic tickets)
+    columns:
+      - name: check_name
+        tests: [unique, not_null]
+      - name: value_pct
+        tests: [not_null]
+  - name: mart_ai_label_disagreements
+    description: Review queue of ticket texts where Claude and the rules disagree (synthetic tickets)

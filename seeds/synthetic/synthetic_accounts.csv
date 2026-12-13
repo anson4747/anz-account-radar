@@ -1,0 +1,61 @@
+account_id,account_name,segment,state,size_band,active_clients,csm_owner,ae_owner,contract_signed_date,renewal_date,is_synthetic
+ACC001,Fernhill Care at Home,home_care,NSW,enterprise,9228,CSM Avery,AE Ellis,2025-05-01,2028-05-01,true
+ACC002,Redgum Health and Care,mixed,QLD,enterprise,9712,CSM Brooks,AE Gupta,2023-01-01,2029-01-01,true
+ACC003,Redgum Community Care,home_care,NSW,large,1971,CSM Diaz,AE Gupta,2024-10-01,2027-10-01,true
+ACC004,Tasman Home Care,home_care,ACT,small,176,CSM Diaz,AE Fraser,2022-05-01,2028-05-01,true
+ACC005,Highland Support Services,disability,QLD,large,3819,CSM Chen,AE Ellis,2022-12-01,2028-12-01,true
+ACC006,Paperbark Care at Home,home_care,VIC,large,2770,CSM Chen,AE Fraser,2023-01-01,2029-01-01,true
+ACC007,Eucalypt Health and Care,mixed,VIC,large,2809,CSM Brooks,AE Gupta,2022-04-01,2028-04-01,true
+ACC008,Highland Community Care,home_care,NZ,mid,575,CSM Brooks,AE Fraser,2023-06-01,2029-06-01,true
+ACC009,Golden Plains Inclusion,disability,VIC,large,1743,CSM Avery,AE Gupta,2025-04-01,2028-04-01,true
+ACC010,Heritage Community Care,home_care,WA,small,91,CSM Diaz,AE Ellis,2023-03-01,2029-03-01,true
+ACC011,Fernhill Home Care,home_care,NSW,small,111,CSM Avery,AE Fraser,2022-07-01,2028-07-01,true
+ACC012,Wattle Grove Home Care,home_care,VIC,large,1878,CSM Diaz,AE Gupta,2023-02-01,2029-02-01,true
+ACC013,Yarra Bend Support Services,disability,VIC,mid,327,CSM Avery,AE Gupta,2023-12-01,2026-12-01,true
+ACC014,Paperbark Home Care,home_care,WA,enterprise,8579,CSM Avery,AE Ellis,2024-02-01,2027-02-01,true
+ACC015,Yarra Bend Care at Home,home_care,TAS,mid,387,CSM Chen,AE Fraser,2023-05-01,2029-05-01,true
+ACC016,Saltbush Support Services,disability,WA,mid,1174,CSM Diaz,AE Fraser,2023-04-01,2029-04-01,true
+ACC017,Limestone Coast Community Services,mixed,WA,small,198,CSM Brooks,AE Gupta,2023-06-01,2029-06-01,true
+ACC018,Mallee Support Services,disability,NSW,small,88,CSM Brooks,AE Ellis,2024-06-01,2027-06-01,true
+ACC019,Riverbend Inclusion,disability,WA,large,2118,CSM Chen,AE Gupta,2025-07-01,2028-07-01,true
+ACC020,Silver Wattle Home Care,home_care,VIC,large,2736,CSM Brooks,AE Gupta,2022-12-01,2028-12-01,true
+ACC021,Jacaranda Community Services,mixed,NSW,mid,1041,CSM Diaz,AE Ellis,2024-05-01,2027-05-01,true
+ACC022,Lakeside Home Care,home_care,VIC,mid,302,CSM Brooks,AE Fraser,2025-03-01,2028-03-01,true
+ACC023,Eucalypt Inclusion,disability,VIC,small,238,CSM Avery,AE Fraser,2022-07-01,2028-07-01,true
+ACC024,Highland Disability Services,disability,WA,mid,1120,CSM Chen,AE Fraser,2022-07-01,2028-07-01,true
+ACC025,Coastal Inclusion,disability,VIC,small,127,CSM Diaz,AE Fraser,2022-11-01,2028-11-01,true
+ACC026,Saltbush Home Care,home_care,QLD,small,258,CSM Brooks,AE Gupta,2024-10-01,2027-10-01,true
+ACC027,Southern Cross Home Care,home_care,VIC,mid,1123,CSM Avery,AE Gupta,2022-07-01,2028-07-01,true
+ACC028,Murray Valley Inclusion,disability,NSW,large,2401,CSM Chen,AE Fraser,2024-10-01,2027-10-01,true
+ACC029,Driftwood Health and Care,mixed,VIC,large,3405,CSM Chen,AE Gupta,2022-07-01,2028-07-01,true
+ACC030,Yarra Bend Community Care,home_care,QLD,small,216,CSM Avery,AE Ellis,2023-05-01,2029-05-01,true
+ACC031,Kookaburra Health and Care,mixed,VIC,small,153,CSM Avery,AE Gupta,2024-10-01,2027-10-01,true
+ACC032,Bluegum Care Group,mixed,WA,small,295,CSM Avery,AE Fraser,2022-11-01,2028-11-01,true
+ACC033,Banksia Community Care,home_care,WA,mid,374,CSM Brooks,AE Gupta,2022-10-01,2028-10-01,true
+ACC034,Fernhill Inclusion,disability,NZ,small,100,CSM Chen,AE Ellis,2022-05-01,2028-05-01,true
+ACC035,Golden Plains Community Care,home_care,NZ,enterprise,4330,CSM Diaz,AE Ellis,2023-07-01,2029-07-01,true
+ACC036,Bluegum Support Services,disability,VIC,mid,1067,CSM Avery,AE Ellis,2024-01-01,2027-01-01,true
+ACC037,Fernhill Community Services,mixed,SA,large,3374,CSM Diaz,AE Gupta,2024-07-01,2027-07-01,true
+ACC038,Kookaburra Community Care,home_care,WA,mid,682,CSM Diaz,AE Fraser,2025-01-01,2028-01-01,true
+ACC039,Fernhill Support Services,disability,QLD,mid,389,CSM Brooks,AE Fraser,2023-04-01,2029-04-01,true
+ACC040,Redgum Inclusion,disability,NSW,small,81,CSM Avery,AE Ellis,2023-02-01,2029-02-01,true
+ACC041,Mallee Community Care,home_care,TAS,small,253,CSM Chen,AE Fraser,2022-11-01,2028-11-01,true
+ACC042,Southern Cross Community Care,home_care,QLD,mid,644,CSM Brooks,AE Gupta,2023-01-01,2029-01-01,true
+ACC043,Coastal Community Care,home_care,VIC,mid,1048,CSM Diaz,AE Ellis,2023-06-01,2029-06-01,true
+ACC044,Cedar Ridge Community Care,home_care,VIC,mid,1071,CSM Brooks,AE Ellis,2024-02-01,2027-02-01,true
+ACC045,Yarra Bend Home Care,home_care,VIC,mid,775,CSM Diaz,AE Fraser,2024-09-01,2027-09-01,true
+ACC046,Tasman Disability Services,disability,WA,small,226,CSM Brooks,AE Gupta,2025-06-01,2028-06-01,true
+ACC047,Southern Cross Community Services,mixed,SA,mid,635,CSM Chen,AE Gupta,2022-06-01,2028-06-01,true
+ACC048,Bellbird Home Care,home_care,QLD,mid,766,CSM Diaz,AE Fraser,2024-03-01,2027-03-01,true
+ACC049,Bluegum Care Homes,residential,VIC,enterprise,10117,CSM Avery,AE Ellis,2024-01-01,2027-01-01,true
+ACC050,Highland Community Services,mixed,VIC,small,278,CSM Chen,AE Ellis,2024-06-01,2027-06-01,true
+ACC051,Heritage Care at Home,home_care,NSW,small,147,CSM Diaz,AE Ellis,2022-08-01,2028-08-01,true
+ACC052,Redgum Home Care,home_care,VIC,small,214,CSM Brooks,AE Ellis,2025-09-01,2028-09-01,true
+ACC053,Saltbush Care at Home,home_care,VIC,enterprise,4316,CSM Brooks,AE Gupta,2024-08-01,2027-08-01,true
+ACC054,Bluegum Community Care,home_care,QLD,mid,560,CSM Diaz,AE Fraser,2024-08-01,2027-08-01,true
+ACC055,Saltbush Care Group,mixed,NSW,enterprise,8496,CSM Avery,AE Ellis,2022-02-01,2028-02-01,true
+ACC056,Highland Home Care,home_care,VIC,small,108,CSM Brooks,AE Fraser,2024-06-01,2027-06-01,true
+ACC057,Jacaranda Community Care,home_care,QLD,enterprise,8826,CSM Avery,AE Ellis,2025-04-01,2028-04-01,true
+ACC058,Silver Wattle Care at Home,home_care,VIC,mid,329,CSM Brooks,AE Gupta,2025-03-01,2028-03-01,true
+ACC059,Northern Star Care at Home,home_care,WA,enterprise,6576,CSM Diaz,AE Gupta,2024-05-01,2027-05-01,true
+ACC060,Saltbush Community Care,home_care,VIC,mid,1174,CSM Diaz,AE Ellis,2024-03-01,2027-03-01,true

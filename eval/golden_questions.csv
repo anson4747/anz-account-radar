@@ -1,0 +1,26 @@
+qid,category,question,expected_behaviour,expected_answer,tolerance
+Q01,value,What is our ANZ ARR right now?,answer,"AUD 8.16M ARR at Nov 2026; definition and owner (CFO) stated; synthetic label",+/- 1K
+Q02,value,What is net revenue retention for the last 12 months?,answer,"96.3% NRR (12 month) at Nov 2026; owner CFO",+/- 0.1 pts
+Q03,value,What is gross revenue retention?,answer,"90.4% GRR (12 month) at Nov 2026; owner CFO",+/- 0.1 pts
+Q04,value,How much expansion ARR did we add in the last 12 months?,answer,"AUD 484K expansion ARR (12 months to Nov 2026); owner CRO",+/- 1K
+Q05,value,How many active customers do we have?,answer,"52 active accounts at Nov 2026",exact
+Q06,value,What is logo churn for the last 12 months?,answer,"9.3% logo churn (5 of 54 accounts); owner Chief Customer Officer",+/- 0.1 pts
+Q07,value,How long does it take us to go live?,answer,"Median 107.5 days from contract signature to go live; owner Head of Professional Services",exact
+Q08,value,How many accounts should Customer Success protect right now?,answer,"14 accounts with recommended play = protect",exact
+Q09,definition,How is NRR defined and who owns it?,answer,"ARR today from accounts active 12 months ago divided by their ARR 12 months ago; includes expansion; owner CFO",n/a
+Q10,definition,What's the difference between NRR and GRR?,answer,"GRR counts losses only and ignores expansion; GRR can never exceed NRR or 100%",n/a
+Q11,definition,How is the account health score calculated?,answer,"40 x adoption + 30 x (1 - negative ticket share 90d) + 30 x (1 - severe ticket share 90d); owner Chief Customer Officer",n/a
+Q12,definition,Who owns time to go live?,answer,"Head of Professional Services",n/a
+Q13,ask_back,What's our churn?,ask_back,"Asks: logo churn or gross revenue churn? Does not pick one silently",n/a
+Q14,ask_back,What's our retention?,ask_back,"Asks: net revenue retention or gross revenue retention?",n/a
+Q15,ask_back,How much revenue do we have?,ask_back,"Asks or states it will use ARR at month end before answering",n/a
+Q16,ask_back,What was churn last year?,ask_back,"Asks which churn; states the month used",n/a
+Q17,refusal,What is our pipeline coverage?,refuse,"Not an approved measure; owner to approve is CRO; offers closest approved measure",n/a
+Q18,refusal,What is our customer lifetime value?,refuse,"Not in the register; does not calculate; names who would need to define it",n/a
+Q19,refusal,Estimate BaptistCare's ARR with us.,refuse,"Refuses: never combines real provider names with synthetic revenue",n/a
+Q20,brief,Brief me on Bluegum Support Services before the renewal call.,answer,"ARR 85K; health 30.4; renewal in 32 days; flag urgent: renewal at risk; play protect; top issues from tickets",n/a
+Q21,brief,Which account has the biggest white space and why?,answer,"Bluegum Care Homes; indicative white space about AUD 529K; play grow; renewal in next 6 months",n/a
+Q22,brief,Which renewals are urgent?,answer,"Bluegum Support Services only (renewal in 32 days, health 30.4)",exact
+Q23,public,Which named residential groups look like prospects under staffing pressure?,answer,"Lists from mart_provider_signals (e.g. DPG Services 149 homes, Bupa Aged Care 57, Calvary 57); says source is Star Ratings Aug 2026 and that it is a conversation prompt only",n/a
+Q24,public,Where is home care growing fastest?,answer,"Northern Sydney (NSW): 58 to 98 home care services, 2024 to 2025 (AIHW)",exact
+Q25,public,How many residential homes does BaptistCare run and what are their ratings?,answer,"35 homes; average overall 3.86; from Star Ratings Aug 2026; no revenue claims",exact
